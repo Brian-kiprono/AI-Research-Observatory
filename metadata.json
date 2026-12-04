@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Observatory",
+  "description": "Explore AI research publications, foundation models, datasets, benchmarks, institutions, and scientific developments from verifiable sources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

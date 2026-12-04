@@ -1,0 +1,278 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private researcher profile, preferences, and notification settings.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "theme": {
+          "type": "string",
+          "enum": ["dark", "light"]
+        },
+        "researchInterests": {
+          "type": "array",
+          "description": "Up to 12 selected AI/scientific topics."
+        },
+        "followedInstitutions": {
+          "type": "array",
+          "description": "Up to 12 followed research institutions."
+        },
+        "emailAlertsEnabled": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "displayName", "theme", "emailAlertsEnabled", "createdAt", "updatedAt"]
+    },
+    "ResearchBookmark": {
+      "title": "ResearchBookmark",
+      "description": "Saved paper, model, dataset, or scientific discovery with personal notes and tags.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "itemId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "itemType": {
+          "type": "string",
+          "enum": ["paper", "model", "dataset", "discovery"]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 320
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "sourceProvider": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "sourceUrl": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 512
+        },
+        "tags": {
+          "type": "array",
+          "description": "Up to 10 user tags."
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "collectionId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "itemId", "itemType", "title", "sourceProvider", "sourceUrl", "tags", "notes", "createdAt", "updatedAt"]
+    },
+    "ResearchCollection": {
+      "title": "ResearchCollection",
+      "description": "Named personal library collection for organizing saved research items.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "name", "description", "createdAt", "updatedAt"]
+    },
+    "ResearchProject": {
+      "title": "ResearchProject",
+      "description": "Structured research workspace project with questions, linked artifacts, and findings.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "review", "archived"]
+        },
+        "researchQuestions": {
+          "type": "array",
+          "description": "Up to 15 research questions."
+        },
+        "attachedPaperIds": {
+          "type": "array",
+          "description": "Up to 30 linked paper identifiers."
+        },
+        "attachedModelIds": {
+          "type": "array",
+          "description": "Up to 20 linked model identifiers."
+        },
+        "attachedDatasetIds": {
+          "type": "array",
+          "description": "Up to 20 linked dataset identifiers."
+        },
+        "findings": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "description",
+        "status",
+        "researchQuestions",
+        "attachedPaperIds",
+        "attachedModelIds",
+        "attachedDatasetIds",
+        "findings",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProjectAttachment": {
+      "title": "ProjectAttachment",
+      "description": "Metadata record for a validated attachment stored in Firebase Storage.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "projectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "fileName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "contentType": {
+          "type": "string",
+          "enum": ["text/plain", "text/markdown", "application/pdf", "application/json", "image/png", "image/jpeg", "image/webp"]
+        },
+        "sizeBytes": {
+          "type": "integer"
+        },
+        "storagePath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["userId", "projectId", "fileName", "contentType", "sizeBytes", "storagePath", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private researcher account settings and preferences, strictly accessible only by the verified owner."
+    },
+    "/users/{userId}/bookmarks/{bookmarkId}": {
+      "schema": { "$ref": "#/entities/ResearchBookmark" },
+      "description": "User's saved papers, models, datasets, and discoveries."
+    },
+    "/users/{userId}/collections/{collectionId}": {
+      "schema": { "$ref": "#/entities/ResearchCollection" },
+      "description": "User-organized research collections."
+    },
+    "/users/{userId}/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/ResearchProject" },
+      "description": "User's research workspace projects."
+    },
+    "/users/{userId}/projects/{projectId}/attachments/{attachmentId}": {
+      "schema": { "$ref": "#/entities/ProjectAttachment" },
+      "description": "Validated attachment metadata referencing Firebase Storage objects."
+    }
+  }
+}

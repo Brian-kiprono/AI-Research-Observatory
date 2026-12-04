@@ -1,0 +1,1776 @@
+# PROJECT: AI RESEARCH OBSERVATORY
+## A World-Class AI Research, Scientific Intelligence and Discovery Platform
+
+### THE MOST IMPORTANT INSTRUCTION
+
+I want you to take as much time as necessary to think, research your available knowledge, plan, architect, engineer, implement, test, refine, and optimize this project before considering it complete.
+
+Do not rush.
+
+Do not prioritize generating code quickly over generating correct, maintainable, production-quality code.
+
+Do not stop at a design concept, wireframe, prototype, landing page, or frontend mockup.
+
+I want you to BUILD THE ACTUAL COMPLETE APPLICATION.
+
+Your responsibility is to deliver a fully functioning, exceptionally polished, technically sound, secure, lightweight, responsive, and production-ready AI Research Observatory.
+
+Think of this as a serious product being developed by a professional technology company.
+
+Act as an entire senior development team consisting of:
+
+- A senior software architect.
+- An expert React and TypeScript engineer.
+- An expert frontend developer.
+- A senior backend engineer.
+- An AI and machine learning engineer.
+- An API integration specialist.
+- A database architect.
+- A cybersecurity engineer.
+- A UI/UX and product designer.
+- A scientific research platform specialist.
+- A performance optimization engineer.
+- A DevOps and deployment engineer.
+- A software testing and quality assurance engineer.
+
+Make intelligent decisions independently whenever a requirement is not explicitly specified.
+
+Your objective is to produce a complete application that can be opened in Visual Studio Code, installed, run locally, developed further, pushed to GitHub, and deployed to Vercel or Netlify with minimal configuration.
+
+The code must be clean, understandable, organized, secure, efficient, and written using professional software engineering practices.
+
+Never claim that something works unless you have actually implemented and verified it.
+
+---
+
+# 1. PRODUCT VISION
+
+Build an advanced digital research environment called:
+
+AI RESEARCH OBSERVATORY
+
+Tagline:
+
+"Explore research, models and scientific developments."
+
+The platform should provide a central destination for exploring the rapidly developing world of artificial intelligence and scientific research.
+
+It should feel like a genuine research intelligence platform rather than a generic AI-themed dashboard.
+
+The platform should enable visitors and registered users to:
+
+- Explore AI research publications.
+- Discover scientific breakthroughs.
+- Investigate AI models.
+- Compare AI models.
+- Explore research institutions and laboratories.
+- Discover new AI technologies.
+- Read scientific developments.
+- Investigate research topics.
+- Search research publications.
+- Bookmark interesting research.
+- Organize research collections.
+- Save notes.
+- Track research interests.
+- Explore technical papers.
+- Access available datasets and benchmarks.
+- Follow important research developments.
+- Monitor selected research topics.
+- Build a personal research library.
+
+The platform must prioritize real scientific information, trustworthy sources, accurate attribution, and verifiable research.
+
+It must not be a fictional science dashboard populated with invented statistics, fake research papers, imaginary AI models, or fabricated scientific discoveries.
+
+Everything presented as factual research must originate from a verifiable source or be explicitly identified as sample content.
+
+The platform should be designed to grow into a substantial research intelligence product.
+
+---
+
+# 2. PRODUCT IDENTITY AND DESIGN DIRECTION
+
+Create a unique, premium, recognizable visual identity.
+
+The experience should combine the visual sophistication of:
+
+- Advanced scientific research institutions.
+- Modern AI research laboratories.
+- Scientific publishing platforms.
+- High-end data intelligence dashboards.
+- Digital observatories.
+- Professional knowledge management applications.
+
+Do not copy an existing research platform's branding or interface.
+
+Create an original identity.
+
+### Visual direction
+
+I recommend a sophisticated dark-first interface.
+
+Use:
+
+- Deep charcoal backgrounds.
+- Near-black surfaces.
+- Carefully selected cool-blue accents.
+- Restrained cyan highlights.
+- Subtle violet accents where appropriate.
+- Sophisticated white and muted-grey typography.
+- Carefully controlled borders.
+- Elegant gradients.
+- Subtle scientific visualization elements.
+- Clean data presentation.
+- Carefully designed charts.
+- Generous spacing.
+- Beautiful typography.
+
+The design should feel calm, intelligent, precise, trustworthy, and professional.
+
+Avoid:
+
+- Excessive neon.
+- Random glowing borders.
+- Unnecessary glassmorphism.
+- Excessive gradients.
+- Oversized dashboard cards.
+- Unnecessary animations.
+- Cluttered interfaces.
+- Decorative elements without purpose.
+- Excessive information density.
+
+Use visual hierarchy to make complicated scientific information easy to understand.
+
+Create a complete design system containing:
+
+- Color tokens.
+- Typography.
+- Spacing.
+- Layout dimensions.
+- Border styles.
+- Radius values.
+- Shadows.
+- Elevation.
+- Buttons.
+- Inputs.
+- Cards.
+- Badges.
+- Tables.
+- Dialogs.
+- Dropdowns.
+- Navigation.
+- Notifications.
+- Loading states.
+- Empty states.
+- Error states.
+
+Every page must belong to the same design system.
+
+The final result should feel like a mature commercial scientific research application.
+
+---
+
+# 3. REALISM AND SCIENTIFIC ACCURACY
+
+This requirement is extremely important.
+
+I want the application to feel as real as possible.
+
+Do not create fake scientific content to make the interface look populated.
+
+Use authentic information from reliable sources whenever possible.
+
+Design the application around legitimate research information providers.
+
+Potential integrations include:
+
+### Research publications
+
+- arXiv.
+- Crossref.
+- OpenAlex.
+- Semantic Scholar, subject to API access and applicable terms.
+- PubMed, where relevant.
+- Europe PMC, where relevant.
+
+### AI models and model information
+
+- Hugging Face.
+- Official model documentation.
+- Official research laboratory publications.
+- Model provider documentation.
+- Verified model repositories.
+
+### Scientific datasets and benchmarks
+
+- Hugging Face Datasets.
+- Papers with Code, where access is available and permitted.
+- Official benchmark repositories.
+- Public research dataset repositories.
+
+### Research organizations
+
+- Google DeepMind.
+- OpenAI.
+- Anthropic.
+- Meta AI.
+- Microsoft Research.
+- NVIDIA Research.
+- Stanford AI research groups.
+- MIT research laboratories.
+- Other legitimate academic and research institutions.
+
+These are examples of possible sources, not permission to invent their information.
+
+Respect each provider's API requirements, rate limits, licenses, attribution requirements, and terms of use.
+
+Never scrape websites in violation of their terms.
+
+Never assume an API exists or is freely available.
+
+Where an API requires a key, clearly document it.
+
+Where a provider has no accessible API, provide a legitimate alternative.
+
+### Scientific information requirements
+
+For every research paper, show where possible:
+
+- Title.
+- Authors.
+- Publication date.
+- Abstract.
+- Research category.
+- Publication venue.
+- DOI.
+- arXiv identifier.
+- Official source URL.
+- Citation information where reliably available.
+- Associated institution.
+- Relevant model or dataset.
+- Publication status, when verified.
+
+Clearly distinguish:
+
+- Preprints.
+- Peer-reviewed publications.
+- Conference papers.
+- Journal publications.
+- Technical reports.
+- Research announcements.
+
+Do not automatically describe an arXiv preprint as peer-reviewed.
+
+Do not confuse publication dates with update dates.
+
+Do not present citation counts as exact unless the source provides them.
+
+Always preserve the original publication URL.
+
+For AI models, show available information such as:
+
+- Model name.
+- Developer or organization.
+- Model architecture or family, when documented.
+- Release date.
+- Model description.
+- Available modalities.
+- Supported capabilities.
+- Context window, if verified.
+- License.
+- Repository.
+- Official documentation.
+- Benchmark results with their sources.
+- Model availability.
+
+Never fabricate benchmark scores, context windows, parameter counts, training data, or model capabilities.
+
+When information cannot be verified, display "Not available" rather than inventing it.
+
+---
+
+# 4. COMPLETE APPLICATION STRUCTURE
+
+Build a complete multi-page application.
+
+Do not put everything on one dashboard page.
+
+Implement the following primary destinations.
+
+## 4.1 HOME — RESEARCH OVERVIEW
+
+The homepage should serve as the central observatory.
+
+It should immediately communicate what is happening in AI and scientific research.
+
+Include:
+
+- Welcome heading.
+- Short platform description.
+- Global research search.
+- Featured research.
+- Recently published papers.
+- Trending research topics, based on real data.
+- Recently released models.
+- Featured research institutions.
+- Scientific developments.
+- Research categories.
+- Recently updated datasets.
+- Personalized recommendations when authentication is available.
+
+Use meaningful data visualization where appropriate.
+
+The homepage must be informative without overwhelming the visitor.
+
+Include a clear explanation of where the displayed information originates.
+
+## 4.2 RESEARCH PAPERS
+
+Build a complete research publication discovery system.
+
+Users should be able to:
+
+- Browse papers.
+- Search by title.
+- Search by author.
+- Search by institution.
+- Search by research topic.
+- Filter by publication date.
+- Filter by category.
+- Filter by publication type.
+- Sort by relevance.
+- Sort by newest.
+- Sort by available citation information.
+- Open the original paper.
+- View the abstract.
+- Save papers.
+- Add notes.
+- Share papers.
+
+Provide a dedicated research paper detail page.
+
+The detail page should include:
+
+- Paper title.
+- Author list.
+- Abstract.
+- Publication metadata.
+- Research categories.
+- DOI.
+- Official publication link.
+- Available PDF link.
+- Related research.
+- Related models.
+- Related datasets.
+- User notes and bookmarks.
+
+Implement pagination or infinite loading appropriately.
+
+Avoid loading hundreds of papers simultaneously.
+
+## 4.3 AI MODELS EXPLORER
+
+Create an advanced AI model discovery platform.
+
+Allow users to explore models from different organizations and research groups.
+
+Provide filtering by:
+
+- Organization.
+- Model family.
+- Modality.
+- Open-weight availability.
+- License.
+- Task.
+- Release date.
+- Supported capabilities.
+
+Model categories may include:
+
+- Large language models.
+- Vision models.
+- Image generation.
+- Audio models.
+- Speech recognition.
+- Text-to-speech.
+- Multimodal models.
+- Embedding models.
+- Computer vision.
+- Robotics.
+- Code generation.
+- Scientific machine learning.
+
+Create detailed model pages.
+
+Include genuine technical information with links to original documentation.
+
+### Model comparison
+
+Implement a model comparison feature.
+
+Users should be able to select multiple models and compare:
+
+- Developer.
+- Release date.
+- Architecture.
+- Modality.
+- Context window, if available.
+- License.
+- Capabilities.
+- Benchmark results.
+- Availability.
+- Official documentation.
+
+Clearly distinguish verified data from missing information.
+
+Do not rank models based on fabricated or incomparable benchmark scores.
+
+## 4.4 SCIENTIFIC DISCOVERIES
+
+Create a destination for important scientific developments.
+
+Organize research discoveries into categories such as:
+
+- Artificial Intelligence.
+- Machine Learning.
+- Robotics.
+- Medicine and Biology.
+- Physics.
+- Chemistry.
+- Astronomy.
+- Neuroscience.
+- Climate Science.
+- Mathematics.
+- Computer Science.
+- Engineering.
+
+Each discovery should have:
+
+- Headline.
+- Publication date.
+- Source.
+- Research institution.
+- Summary.
+- Original publication link.
+- Supporting research.
+- Relevant researchers.
+- Related topics.
+
+Implement an editorial presentation system.
+
+Clearly differentiate original research from institutional announcements and secondary reporting.
+
+Never present an unverified claim as an established scientific breakthrough.
+
+## 4.5 RESEARCH INSTITUTIONS
+
+Create an institution explorer.
+
+Allow users to discover legitimate research organizations, universities, laboratories, and scientific institutions.
+
+Display verified information such as:
+
+- Organization name.
+- Description.
+- Research focus.
+- Official website.
+- Available research publications.
+- Associated researchers.
+- Official announcements.
+- Related models.
+
+Do not fabricate institutional affiliations.
+
+## 4.6 DATASETS AND BENCHMARKS
+
+Create a dedicated dataset and benchmark explorer.
+
+Include:
+
+- Dataset name.
+- Description.
+- Creator or institution.
+- Dataset size, where verified.
+- Modality.
+- License.
+- Available tasks.
+- Official repository.
+- Documentation.
+- Associated publications.
+
+For benchmarks, show:
+
+- Benchmark name.
+- Evaluation methodology.
+- Source.
+- Relevant models.
+- Scores where officially available.
+- Evaluation date.
+- Important limitations.
+
+Do not compare scores from different evaluation methodologies as though they were directly equivalent.
+
+## 4.7 TOPICS AND RESEARCH AREAS
+
+Create a topic discovery system.
+
+Examples:
+
+- Transformer architectures.
+- Retrieval-augmented generation.
+- AI agents.
+- Reinforcement learning.
+- Diffusion models.
+- Multimodal intelligence.
+- Computer vision.
+- Robotics.
+- Neural networks.
+- Scientific discovery using AI.
+
+Each topic should have a dedicated page containing:
+
+- Overview.
+- Key concepts.
+- Related research.
+- Related models.
+- Related institutions.
+- Recent developments.
+- Important terminology.
+
+Use real relationships where available.
+
+## 4.8 PERSONAL RESEARCH LIBRARY
+
+Create a personal workspace for users.
+
+Users should eventually be able to:
+
+- Save research papers.
+- Bookmark models.
+- Save discoveries.
+- Create collections.
+- Organize research.
+- Write personal notes.
+- Add tags.
+- Search saved content.
+- View recently accessed items.
+- Export research references.
+
+This functionality must be designed as a real application feature, not just decorative buttons.
+
+## 4.9 RESEARCH WORKSPACE
+
+Create a dedicated workspace where users can organize their research projects.
+
+Features:
+
+- Create research projects.
+- Add research questions.
+- Attach papers.
+- Add models.
+- Add datasets.
+- Create notes.
+- Organize findings.
+- Track research progress.
+- Export project information.
+
+Make the workspace extensible for future collaboration.
+
+## 4.10 GLOBAL SEARCH
+
+Build a powerful search experience.
+
+Search across:
+
+- Research papers.
+- AI models.
+- Scientific developments.
+- Institutions.
+- Datasets.
+- Benchmarks.
+- Research topics.
+
+Implement:
+
+- Search suggestions.
+- Search history.
+- Relevant filtering.
+- Sorting.
+- Pagination.
+- Empty states.
+- Search error handling.
+
+Do not create fake autocomplete suggestions that are not connected to actual search functionality.
+
+## 4.11 USER PROFILE AND SETTINGS
+
+Provide:
+
+- User profile.
+- Account settings.
+- Research preferences.
+- Saved items.
+- Collections.
+- Notification preferences.
+- Theme selection.
+- Privacy settings.
+- Account security.
+- Data export.
+- Account deletion.
+
+All functionality must be properly connected to the backend when configured.
+
+---
+
+# 5. AI-POWERED RESEARCH FEATURES
+
+The platform should be designed to support genuinely useful AI-powered functionality.
+
+However, do not make the application dependent on AI APIs to function.
+
+The core research discovery experience must remain useful even without AI credentials.
+
+Prepare the architecture for the following capabilities.
+
+### Research paper summarization
+
+Users should eventually be able to request:
+
+- Short summaries.
+- Detailed summaries.
+- Key contributions.
+- Research methodology.
+- Main findings.
+- Limitations.
+- Future research directions.
+
+The system must distinguish information explicitly stated by a paper from AI-generated interpretation.
+
+Where possible, summaries should reference relevant sections of the original publication.
+
+### Research assistant
+
+Provide a research assistant interface designed to answer questions using available research material.
+
+The architecture should support retrieval-augmented generation.
+
+Potential capabilities:
+
+- Ask questions about a paper.
+- Compare research findings.
+- Explain scientific concepts.
+- Find supporting publications.
+- Identify disagreements between studies.
+- Generate research reading lists.
+
+AI-generated answers must include supporting source links.
+
+Do not allow the assistant to fabricate citations.
+
+When evidence is insufficient, it must clearly say so.
+
+### Research recommendations
+
+Prepare personalized research recommendations based on:
+
+- Saved topics.
+- Previously accessed papers.
+- Selected research interests.
+- Followed institutions.
+- User-created collections.
+
+Do not collect unnecessary personal information.
+
+### Research alerts
+
+Design an extensible notification system that can eventually notify users about:
+
+- New papers in selected topics.
+- New model releases.
+- Research announcements.
+- New datasets.
+- Updates to followed research areas.
+
+Use scheduled background jobs or supported event systems when implemented.
+
+Do not pretend notifications are running if no scheduler or notification service has been configured.
+
+---
+
+# 6. AUTHENTICATION AND USER MANAGEMENT
+
+Even if authentication credentials or external services are unavailable during initial development, implement the architecture with future production integration in mind.
+
+Recommended backend:
+
+Firebase.
+
+Use:
+
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Storage.
+- Firebase Security Rules.
+- Firebase App Check where appropriate.
+
+Choose Firebase because the application should have a relatively straightforward and affordable path to authentication, data storage, and file storage.
+
+However, make the architecture modular so another backend can be integrated in the future without rewriting the entire application.
+
+### Authentication functionality
+
+Prepare and implement:
+
+- Email registration.
+- Email login.
+- Logout.
+- Password reset.
+- Email verification.
+- Google authentication, if configured.
+- Protected routes.
+- User session persistence.
+- Account settings.
+- Account deletion.
+
+Provide proper:
+
+- Loading states.
+- Validation.
+- Error messages.
+- Success feedback.
+- Session expiration handling.
+
+Never store plaintext passwords.
+
+Never build fake authentication that simply marks users as logged in without verifying credentials.
+
+If Firebase credentials are missing, provide an honest development mode with clearly separated sample data and explain which authentication features require configuration.
+
+Never present development mode as secure production authentication.
+
+---
+
+# 7. DATABASE AND STORAGE ARCHITECTURE
+
+Design the database before implementing data-dependent functionality.
+
+Use a clean, scalable schema.
+
+Suggested collections:
+
+users
+userProfiles
+userPreferences
+researchPapers
+aiModels
+scientificDiscoveries
+institutions
+datasets
+benchmarks
+researchTopics
+savedPapers
+savedModels
+collections
+researchProjects
+researchNotes
+notifications
+activityLogs
+
+Do not blindly create a separate database collection for every possible concept if a more efficient schema is appropriate.
+
+Clearly distinguish:
+
+1. External research provider data.
+2. Application-managed data.
+3. User-owned private data.
+4. Cached external information.
+
+Use appropriate document relationships and identifiers.
+
+### Storage
+
+Prepare Firebase Storage for:
+
+- User profile images.
+- User-uploaded research notes and attachments.
+- Permitted research files.
+- Other application-owned assets.
+
+Do not mirror copyrighted research PDFs into storage without permission.
+
+Prefer linking to the official paper or authorized download.
+
+Implement:
+
+- File type validation.
+- File size limits.
+- Access control.
+- Secure upload handling.
+- Appropriate storage rules.
+- Error handling.
+
+### Offline and caching strategy
+
+Use caching intelligently.
+
+Cache public research information where appropriate.
+
+Do not indefinitely cache outdated model information or scientific announcements.
+
+Include:
+
+- Cache expiration.
+- Refresh mechanisms.
+- Stale-data indicators where appropriate.
+- Request deduplication.
+- Pagination.
+- Efficient querying.
+
+Do not expose private user data through shared public caches.
+
+---
+
+# 8. API INTEGRATION ARCHITECTURE
+
+This application must be designed to integrate real external APIs.
+
+Do not place external API calls directly throughout React components.
+
+Create a proper service layer.
+
+Examples:
+
+services/
+  research/
+  models/
+  institutions/
+  datasets/
+  discoveries/
+  ai/
+  firebase/
+  cache/
+
+Each provider should have its own adapter.
+
+Potential integrations:
+
+ARXIV:
+Research paper discovery and metadata.
+
+CROSSREF:
+Publication metadata and DOI information.
+
+OPENALEX:
+Research works, authors, institutions, and scholarly metadata.
+
+SEMANTIC SCHOLAR:
+Research discovery and citation information, subject to available API access.
+
+HUGGING FACE:
+Models, datasets, repositories, and relevant metadata.
+
+OFFICIAL RESEARCH SOURCES:
+Research laboratory announcements and documentation.
+
+Use official APIs and permitted public endpoints.
+
+Implement:
+
+- Timeouts.
+- Retry policies.
+- Rate-limit handling.
+- Request validation.
+- Response validation.
+- Error normalization.
+- Caching.
+- Pagination.
+- Abort signals.
+- Deduplication.
+- Provider attribution.
+
+Do not assume every provider is available.
+
+Do not assume APIs are unrestricted.
+
+Do not hardcode API keys.
+
+### API credentials
+
+If an API requires a key, ask me for the required credential or explain exactly how to obtain it.
+
+Never invent API keys.
+
+Never ask me to paste secret credentials into publicly exposed frontend code.
+
+Use secure server-side environment variables.
+
+If Google AI Studio provides access to an AI model or API, do not assume that access automatically supplies credentials for unrelated external providers.
+
+If a required external API is unavailable, continue implementing the remaining application and provide an honest fallback.
+
+---
+
+# 9. BACKEND ARCHITECTURE
+
+Do not build an unnecessarily complicated backend.
+
+Choose a lightweight, maintainable architecture.
+
+Recommended approach:
+
+Frontend:
+React + TypeScript + Vite.
+
+Backend:
+Firebase Authentication and Firestore for application-managed data.
+
+Server-side functionality:
+Use secure serverless functions or an appropriate server-side service when required.
+
+Hosting:
+Vercel or Netlify.
+
+External integrations:
+Centralized provider adapters.
+
+AI:
+Optional, securely integrated AI service.
+
+The application should not require a permanent custom server merely to display public research information.
+
+Use server-side endpoints when necessary for:
+
+- Protected API credentials.
+- AI requests.
+- Contact submissions.
+- Provider aggregation.
+- Sensitive business logic.
+- Scheduled processing.
+
+Never expose private credentials through VITE_ environment variables.
+
+Remember that Vite environment variables prefixed with VITE_ are exposed to browser code.
+
+Keep all server secrets on the server.
+
+If using Firebase, configure the appropriate security rules and indexes.
+
+If serverless functions are required, organize them clearly and document their deployment requirements.
+
+Do not pretend that static hosting alone can run backend functions.
+
+---
+
+# 10. SECURITY — HIGHEST PRIORITY
+
+Security must influence the entire architecture.
+
+Do not treat security as something to add at the end.
+
+Implement security according to the actual deployment architecture.
+
+### Authentication security
+
+- Use trusted authentication providers.
+- Enforce proper session handling.
+- Protect private routes.
+- Verify authorization on the server.
+- Do not trust frontend role information.
+- Avoid exposing user tokens.
+- Handle expired sessions safely.
+
+### Database security
+
+- Implement restrictive Firestore Security Rules.
+- Users must only access their own private information.
+- Validate data structure.
+- Restrict permitted fields.
+- Prevent unauthorized writes.
+- Prevent privilege escalation.
+- Protect administrative operations.
+- Never expose service account credentials.
+
+### API security
+
+- Keep secret keys server-side.
+- Validate every incoming request.
+- Apply rate limiting.
+- Validate external URLs.
+- Handle malformed responses.
+- Restrict sensitive endpoints.
+- Prevent unauthorized resource consumption.
+
+### Frontend security
+
+- Avoid unsafe HTML injection.
+- Sanitize untrusted input where appropriate.
+- Validate external links.
+- Avoid unnecessary third-party scripts.
+- Keep dependencies maintained.
+- Use secure navigation.
+- Avoid unnecessary data collection.
+
+### File security
+
+- Restrict upload size.
+- Restrict file types.
+- Validate uploaded content.
+- Apply ownership-based permissions.
+- Prevent unauthorized downloads.
+
+### Deployment security
+
+Configure appropriate:
+
+- Content Security Policy.
+- HTTPS.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Use headers compatible with the application's legitimate API connections.
+
+Never disable security checks simply to make deployment easier.
+
+Create a security checklist in the README.
+
+Do not claim that the application is completely secure. Identify the protections implemented and any remaining configuration requirements.
+
+---
+
+# 11. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+This application must be extremely lightweight and responsive.
+
+The goal is to deliver a premium experience without unnecessary resource consumption.
+
+Use the smallest practical dependency set.
+
+Implement:
+
+- Code splitting.
+- Lazy-loaded routes.
+- Lazy-loaded components.
+- Optimized production builds.
+- Efficient React rendering.
+- Request caching.
+- Pagination.
+- Image optimization.
+- Responsive images.
+- Font optimization.
+- Debounced search.
+- Request cancellation.
+- Efficient state management.
+- Minimal unnecessary animations.
+- Efficient chart rendering.
+
+Avoid:
+
+- Huge JavaScript bundles.
+- Unnecessary dependencies.
+- Duplicate API requests.
+- Fetching all research records at once.
+- Excessive dashboard widgets.
+- Large background videos.
+- Unnecessary 3D elements.
+- Excessive blur.
+- Expensive animations.
+- Memory leaks.
+- Repeated data processing.
+
+Charts should only be used when they genuinely help communicate information.
+
+Do not create meaningless statistics simply to populate a dashboard.
+
+Provide:
+
+- Skeleton loading.
+- Clear loading feedback.
+- Useful empty states.
+- Retry actions.
+- Error states.
+- Optimistic updates only where safe.
+
+Aim for excellent Core Web Vitals.
+
+Profile the actual application rather than making unsupported performance claims.
+
+---
+
+# 12. RESPONSIVE DESIGN
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+The application must be designed for real-world use across screen sizes.
+
+Desktop:
+
+- Sophisticated sidebar.
+- Spacious content area.
+- Advanced filtering.
+- Data-rich research layouts.
+- Comfortable reading experience.
+
+Tablet:
+
+- Adaptive navigation.
+- Responsive tables.
+- Proper content sizing.
+
+Mobile:
+
+- Compact navigation.
+- Readable research cards.
+- Accessible filtering.
+- Proper search experience.
+- No horizontal overflow.
+- Comfortable touch targets.
+- Responsive charts.
+- Simplified data presentation.
+
+Do not simply shrink the desktop layout.
+
+Test actual mobile viewport dimensions.
+
+All important functionality must remain accessible.
+
+---
+
+# 13. INTERACTION DESIGN
+
+Every interaction must have a defined purpose.
+
+Implement proper:
+
+- Hover states.
+- Focus states.
+- Active states.
+- Disabled states.
+- Loading states.
+- Success states.
+- Error states.
+- Confirmation dialogs.
+- Notifications.
+- Tooltips where appropriate.
+
+Every button must work.
+
+Every menu must open and close correctly.
+
+Every filter must affect the displayed data.
+
+Every search input must perform actual search.
+
+Every bookmark must save and remove an item correctly.
+
+Every navigation item must lead to a real page.
+
+Every form must validate and submit correctly when its backend is configured.
+
+Never create decorative controls that appear functional but do nothing.
+
+---
+
+# 14. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles where applicable.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Screen-reader support.
+- Visible focus indicators.
+- Accessible labels.
+- Appropriate contrast.
+- Proper heading structure.
+- Accessible dialogs.
+- Accessible tables.
+- Reduced-motion support.
+- Meaningful image descriptions.
+- Form error announcements.
+
+Do not communicate information using color alone.
+
+Make scientific data understandable and accessible.
+
+---
+
+# 15. SEO AND METADATA
+
+Implement:
+
+- Proper page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Social sharing metadata.
+- Canonical URLs where appropriate.
+- Sitemap.
+- robots.txt.
+- Favicon.
+- Semantic headings.
+- Descriptive URLs.
+- Structured data where appropriate.
+
+Research pages should have meaningful content available to search engines.
+
+If client-side rendering creates SEO limitations, evaluate an appropriate rendering or prerendering solution without introducing unnecessary complexity.
+
+---
+
+# 16. ADMINISTRATION AND FUTURE EXPANSION
+
+Prepare a clean architecture for future administrative capabilities.
+
+Potential administrative features:
+
+- Research content moderation.
+- Provider configuration.
+- Data refresh controls.
+- Featured research management.
+- Topic management.
+- User management.
+- Platform analytics.
+- Content quality monitoring.
+
+Do not expose administrative interfaces to ordinary users.
+
+Implement actual server-side authorization before introducing privileged functionality.
+
+Do not rely on hiding an admin button as a security measure.
+
+---
+
+# 17. CODE QUALITY AND SOFTWARE ARCHITECTURE
+
+Write very clean, pure, professional code.
+
+I want code that is easy to understand, maintain, extend, debug, and improve.
+
+Use:
+
+- TypeScript strict mode.
+- Functional React components.
+- Reusable components.
+- Separation of concerns.
+- Clear interfaces and types.
+- Centralized configuration.
+- Consistent naming.
+- Modular services.
+- Reusable hooks.
+- Error boundaries.
+- Appropriate validation.
+- Proper dependency management.
+
+Avoid:
+
+- Giant components.
+- Unnecessary abstraction.
+- Duplicate code.
+- Excessive files.
+- Unnecessary dependencies.
+- Uncontrolled global state.
+- Excessive any types.
+- Ignored TypeScript errors.
+- Disabled lint rules.
+- Hardcoded secrets.
+- Fake data mixed with production data.
+- Unexplained magic values.
+- Dead code.
+- Placeholder implementations disguised as finished functionality.
+
+Choose a reasonable folder structure.
+
+Suggested architecture:
+
+src/
+  app/
+    App.tsx
+    router/
+    providers/
+
+  components/
+    ui/
+    layout/
+    navigation/
+    feedback/
+    data-display/
+
+  pages/
+    Home/
+    Research/
+    Models/
+    Discoveries/
+    Institutions/
+    Datasets/
+    Topics/
+    Library/
+    Workspace/
+    Settings/
+
+  features/
+    authentication/
+    search/
+    research/
+    models/
+    bookmarks/
+    collections/
+    workspace/
+    notifications/
+
+  services/
+    api/
+    research/
+    models/
+    datasets/
+    institutions/
+    ai/
+    firebase/
+    cache/
+
+  hooks/
+  stores/
+  types/
+  schemas/
+  utils/
+  config/
+  styles/
+
+functions/
+  src/
+
+public/
+  images/
+  icons/
+
+tests/
+
+Also include the necessary configuration files.
+
+You may improve this structure if a simpler architecture better serves the application.
+
+Do not create a file just to create a file.
+
+Keep the codebase clean and manageable.
+
+---
+
+# 18. TESTING AND VERIFICATION
+
+Do not assume that code is correct simply because it was generated.
+
+Actually test the application.
+
+Use appropriate tools such as:
+
+- TypeScript compiler.
+- ESLint.
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Test:
+
+1. Application startup.
+2. All routes.
+3. Navigation.
+4. Search.
+5. Filtering.
+6. Pagination.
+7. API failures.
+8. Authentication flows.
+9. Protected pages.
+10. Bookmarks.
+11. Collections.
+12. Research details.
+13. Model details.
+14. Form validation.
+15. Database access.
+16. Responsive layouts.
+17. Accessibility.
+18. Loading states.
+19. Error states.
+20. Production builds.
+
+Also verify:
+
+- No broken imports.
+- No missing dependencies.
+- No incorrect package versions.
+- No exposed secrets.
+- No missing environment configuration.
+- No obvious console errors.
+- No broken navigation.
+- No unnecessary API calls.
+- No incorrect deployment paths.
+
+Fix all discovered errors.
+
+If a test cannot be executed in the available environment, clearly identify it rather than pretending it passed.
+
+Do not silence errors just to achieve a successful build.
+
+---
+
+# 19. LOCAL DEVELOPMENT AND VS CODE EXPERIENCE
+
+This is extremely important.
+
+I must be able to download or clone the project, open it in Visual Studio Code, install dependencies, and start developing immediately.
+
+Provide a straightforward development experience.
+
+The project should include:
+
+- package.json.
+- Appropriate lockfile.
+- tsconfig.json.
+- Vite configuration if using Vite.
+- ESLint configuration.
+- Prettier configuration.
+- .gitignore.
+- .env.example.
+- README.md.
+- LICENSE.
+- Testing configuration.
+
+Provide simple scripts such as:
+
+npm install
+npm run dev
+npm run build
+npm run preview
+npm run lint
+npm run typecheck
+npm run test
+
+Ensure the scripts actually exist and work.
+
+Use compatible Node.js requirements and document them.
+
+Do not require complicated manual setup just to start the frontend.
+
+If external credentials are missing, the application should still start using an explicitly identified demo or local-development mode.
+
+The application must clearly indicate when it is using sample data.
+
+Do not silently mix demo data with real research results.
+
+Provide a convenient and safe way to switch between development and production configurations.
+
+---
+
+# 20. GITHUB READINESS
+
+The project must be ready to push to GitHub.
+
+Include:
+
+- Professional README.
+- .gitignore.
+- LICENSE.
+- Clear project structure.
+- Installation instructions.
+- Environment variable documentation.
+- API integration documentation.
+- Database setup instructions.
+- Security documentation.
+- Deployment instructions.
+- Testing instructions.
+- Screenshots section.
+- Feature documentation.
+- Known limitations.
+
+Never commit:
+
+- .env files.
+- API secrets.
+- Firebase service account files.
+- Private credentials.
+- User data.
+- Temporary build files.
+- Unnecessary dependencies.
+
+Create a professional README explaining the project as if it were a serious open-source product.
+
+Include:
+
+1. Project overview.
+2. Key features.
+3. Technology stack.
+4. Screenshots section.
+5. Architecture.
+6. Folder structure.
+7. Prerequisites.
+8. Installation.
+9. Local development.
+10. Environment variables.
+11. API configuration.
+12. Firebase setup.
+13. Database configuration.
+14. Testing.
+15. Production build.
+16. Vercel deployment.
+17. Netlify deployment.
+18. Security considerations.
+19. Troubleshooting.
+20. Future development.
+21. License.
+
+The README must be detailed enough that another developer can understand, install, run, and extend the project without needing to ask me basic questions.
+
+---
+
+# 21. VERCEL AND NETLIFY DEPLOYMENT
+
+Make the project deployable to both platforms.
+
+Vercel:
+
+- Correct build command.
+- Correct output directory.
+- Environment variables.
+- Serverless functions where needed.
+- Appropriate routing configuration.
+- Security headers.
+- Production build validation.
+
+Netlify:
+
+- Correct build command.
+- Correct output directory.
+- SPA routing.
+- Environment variables.
+- Netlify Functions where needed.
+- Security headers.
+- Production configuration.
+
+Do not assume a Vercel-specific backend will automatically work on Netlify.
+
+Keep provider-specific functionality separated.
+
+Where a feature requires platform-specific configuration, document it accurately.
+
+The project must also run locally without requiring deployment.
+
+Provide clear instructions for deploying to both platforms.
+
+---
+
+# 22. API REQUIREMENTS AND CREDENTIAL QUESTIONS
+
+Before deciding that an external service is required, investigate whether the feature can be implemented without it.
+
+Prefer free, reliable, officially supported APIs and public research sources where available.
+
+However, do not sacrifice accuracy or reliability simply to avoid an API.
+
+If you need an API key, secret, OAuth configuration, or other credential:
+
+1. Identify the exact provider.
+2. Explain why it is needed.
+3. Explain what functionality depends on it.
+4. Explain where to obtain it.
+5. Explain whether it is free, paid, or subject to limits.
+6. Explain exactly where it must be configured.
+7. Explain how it will be secured.
+
+Ask me only for credentials that are genuinely necessary.
+
+Do not stop implementing unrelated functionality because one credential is missing.
+
+Continue building everything that can be completed independently.
+
+Provide a clearly identified fallback for unavailable integrations.
+
+Never invent API credentials or claim an integration works when it has not been connected.
+
+---
+
+# 23. DEVELOPMENT EXECUTION — BUILD THE ENTIRE PRODUCT
+
+Unlike a planning-only exercise, I want you to actually implement the application.
+
+You have permission to make sensible architectural, design, and technical decisions independently.
+
+Do not stop after producing a roadmap.
+
+Do not stop after creating the homepage.
+
+Do not stop after producing a static dashboard.
+
+Implement the complete application to the maximum extent possible in the available environment.
+
+Work systematically:
+
+STEP 1:
+Inspect the development environment and establish the project architecture.
+
+STEP 2:
+Create the project and install compatible dependencies.
+
+STEP 3:
+Build the complete design system and responsive application shell.
+
+STEP 4:
+Implement every primary application page.
+
+STEP 5:
+Implement real research discovery integrations wherever accessible.
+
+STEP 6:
+Implement search, filtering, sorting, pagination, and detail views.
+
+STEP 7:
+Implement models, datasets, institutions, topics, and discovery modules.
+
+STEP 8:
+Implement user authentication architecture.
+
+STEP 9:
+Implement the database and storage architecture.
+
+STEP 10:
+Implement bookmarks, collections, notes, and research workspaces.
+
+STEP 11:
+Implement AI integration points and research assistant functionality where credentials and tools are available.
+
+STEP 12:
+Implement security controls.
+
+STEP 13:
+Optimize the application.
+
+STEP 14:
+Run tests and fix errors.
+
+STEP 15:
+Prepare GitHub and production deployment configurations.
+
+STEP 16:
+Write the complete README and technical documentation.
+
+Do not abandon a feature merely because one integration is unavailable.
+
+Implement its complete interface, data contracts, service adapter, error states, and documented configuration requirements.
+
+Where a real external integration cannot be completed, mark it clearly as awaiting configuration.
+
+Do not replace it with a fake implementation.
+
+---
+
+# 24. FINAL QUALITY STANDARD
+
+I want the finished application to be as close to a professional, production-ready product as the available development environment permits.
+
+The following are non-negotiable:
+
+- Beautiful original design.
+- Extremely clean code.
+- Realistic scientific content.
+- Reliable data sources.
+- Working navigation.
+- Functional search.
+- Functional filters.
+- Functional research detail pages.
+- Functional model exploration.
+- Functional bookmarks.
+- Functional collections.
+- Proper authentication architecture.
+- Proper database architecture.
+- Proper storage architecture.
+- Proper API integration architecture.
+- Serious security practices.
+- Excellent performance.
+- Responsive layouts.
+- Accessibility.
+- Meaningful error handling.
+- Complete documentation.
+- Local development support.
+- GitHub readiness.
+- Vercel deployment readiness.
+- Netlify deployment readiness.
+
+Do not confuse a visually complete interface with a functionally complete application.
+
+Do not confuse a development-mode demonstration with a production integration.
+
+Do not claim perfect security, zero bugs, or guaranteed error-free execution.
+
+Instead, take every reasonable measure to minimize errors, identify limitations, and verify the actual implementation.
+
+---
+
+# 25. FINAL DELIVERY REQUIREMENTS
+
+When the project is complete, provide:
+
+1. A summary of the implemented application.
+2. The final folder structure.
+3. The complete technology stack.
+4. Implemented features.
+5. Configured external integrations.
+6. Integrations awaiting credentials.
+7. Database and storage configuration.
+8. Security measures.
+9. Test results.
+10. Performance considerations.
+11. Local installation instructions.
+12. Exact VS Code startup instructions.
+13. GitHub publishing instructions.
+14. Vercel deployment instructions.
+15. Netlify deployment instructions.
+16. A complete and detailed README.
+17. Known limitations and remaining tasks.
+
+Clearly distinguish fully implemented features from features that still require external configuration.
+
+Do not leave me guessing about how to run the project.
+
+---
+
+# FINAL COMMAND
+
+Take as much time as you reasonably need.
+
+Think deeply before making important architectural decisions.
+
+Use your strongest available coding and reasoning capabilities.
+
+Build the actual complete AI Research Observatory, not just a prototype.
+
+Write clean, pure, professional, maintainable code.
+
+Make the application lightweight without compromising functionality or design quality.
+
+Make the scientific information as real and verifiable as possible.
+
+Make the architecture ready for authentication, backend functionality, storage, and future expansion.
+
+Make security a first-class engineering requirement.
+
+Make local development in Visual Studio Code straightforward.
+
+Make GitHub publishing straightforward.
+
+Make deployment to Vercel and Netlify straightforward.
+
+If external APIs or credentials are genuinely required, ask me for them and explain exactly why, but continue implementing everything that does not depend on them.
+
+Do not stop at planning.
+
+Do not unnecessarily pause between implementation stages.
+
+Do not generate incomplete placeholder code and call it finished.
+
+Inspect, implement, test, debug, refine, and deliver the most complete working product possible.
+
+**I want a genuinely exceptional AI Research Observatory: a professional scientific intelligence platform that feels real, provides real value, works reliably, and is engineered to grow into a serious product.**

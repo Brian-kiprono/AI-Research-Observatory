@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+firebase-debug.log
+firestore-debug.log
+serviceAccountKey*.json
+*firebase-adminsdk*.json
+.vercel
+.netlify
